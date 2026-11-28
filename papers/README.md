@@ -24,6 +24,7 @@ The [DOT source](paper-references.dot) can be re-rendered with `dot -Tsvg papers
 | Viability-constrained value formation | [embedded-value-formation.tex](embedded-value-formation/embedded-value-formation.tex) | [PDF](embedded-value-formation/embedded-value-formation.pdf) | `embedded-value-formation/build.sh` |
 | From orienting signals to self-pointers | [self-pointers.tex](self-pointers/self-pointers.tex) | [PDF](self-pointers/self-pointers.pdf) | `self-pointers/build.sh` |
 | Value-bundle inference | [value-bundle-inference.tex](value-bundle-inference/value-bundle-inference.tex) | [PDF](value-bundle-inference/value-bundle-inference.pdf) | `value-bundle-inference/build.sh` |
+| Moral / ethics / normics (M/E/N dissociation) | [moral-ethics-normics.tex](moral-ethics-normics/moral-ethics-normics.tex) | [PDF](moral-ethics-normics/moral-ethics-normics.pdf) | `moral-ethics-normics/build.sh` |
 
 Build from the repo root:
 
@@ -41,6 +42,7 @@ papers/unit-of-caring/build.sh         # pdflatex + bibtex + pdflatex ×2
 papers/embedded-value-formation/build.sh   # pdflatex + bibtex + pdflatex ×2
 papers/self-pointers/build.sh   # pdflatex + bibtex + pdflatex ×2
 papers/value-bundle-inference/build.sh   # pdflatex + bibtex + pdflatex ×2
+papers/moral-ethics-normics/build.sh
 ```
 
 LaTeX build artifacts (`*.aux`, `*.log`, etc.) are gitignored. Paper PDFs are tracked in git; regenerate after source changes.

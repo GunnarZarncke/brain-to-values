@@ -89,6 +89,12 @@ Proposes a minimal computational experiment on how privileged organism-centered 
 
 Argues that the dimensions easiest to infer from behavior need not be the dimensions that organize successful regulation. Combines an observability effect (negative deviations are rarer and more distinctive) with a capability effect (successful constraints can preserve a large reachable set). The resulting capability–observability inversion warns that value learning can overfit failure residuals rather than recover low-rank value bundles.
 
+### [Needs for Moral, Ethics, and Norms Dissociate](papers/moral-ethics-normics/moral-ethics-normics.pdf)
+
+**November 2026** · [source](papers/moral-ethics-normics/moral-ethics-normics.tex) · [archival dataset](papers/moral-ethics-normics/README.md)
+
+Proposes that moral (conduct), ethical (justification), and normic (coordination) activity can have partially dissociable satisfaction conditions, predicting six directional closure patterns. Reports an audited archival sample of 147 public episodes with multi-label pattern coding. Build with `papers/moral-ethics-normics/build.sh`.
+
 ## Quickstart
 
 ```bash

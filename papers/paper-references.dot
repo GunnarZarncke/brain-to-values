@@ -33,6 +33,7 @@ digraph paper_references {
     LHCR [label="Beyond the Value\nReadout (LHCV Recon.)\n(Oct 2026)"];
     LRCI [label="Low-Rank Control\nInterfaces\n(Jul 2026)"];
     VBI  [label="Value-Bundle\nInference\n(Oct 2026)"];
+    MEN  [label="Moral / Ethics /\nNormics (M/E/N)\n(Nov 2026)"];
 
     // agency-detect (external; dashed border)
     UAD  [label="Unsupervised Agent\nDiscovery (UAD)\n(agency-detect)", fillcolor="white", style="rounded,dashed", color="#888888", fontcolor="#666666"];
@@ -47,7 +48,7 @@ digraph paper_references {
     { rank=same; VBD; UoC; }
     { rank=same; VV; OHV; }
     { rank=same; APP; PCC; }
-    { rank=min; LHCR; LRCI; VBI; }
+    { rank=min; LHCR; LRCI; VBI; MEN; }
 
     // Explicit citations (solid); transitive edges omitted
     LHV  -> FEL  [label="cites", penwidth=2, color="#2a6099"];
@@ -73,6 +74,9 @@ digraph paper_references {
     PCC  -> LHCV [style=dashed, color="#999999"];
     PCC  -> UoC  [style=dashed, color="#999999"];
     PCC  -> VBI  [style=dashed, color="#999999"];
+    MEN  -> UoC  [style=dashed, color="#999999", label="motivational\nsatisfaction"];
+    MEN  -> VV   [style=dashed, color="#999999", label="value\nformation"];
+    PCC  -> MEN  [style=dashed, color="#999999"];
 
     // Conceptual dependencies (dashed); transitive edges omitted
     LHCV -> LHV  [style=dashed, label="extends"];

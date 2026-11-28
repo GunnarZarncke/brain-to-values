@@ -1,0 +1,97 @@
+version: "1.0"
+study: selective_normative_closure_rerun
+
+corpora:
+  oss_governance:
+    label: Open-source governance conflicts
+    min_accepted: 30
+  exit_documents:
+    label: Exit documents and costly rejection
+    min_accepted: 30
+  whistleblower_co:
+    label: Whistleblower and conscientious objection
+    min_accepted: 30
+  conduct_discourse:
+    label: Professional conduct, discipline, and post-resolution conduct talk
+    min_accepted: 30
+  judicial_dissent_overflow:
+    label: Judicial dissent overflow
+    max_cases: 10
+    enabled: overflow_only
+
+prefilter:
+  min_inclusion_score: 6
+
+models:
+  prefilter: gpt-4o-mini
+  extract: gpt-4o-mini
+  code: gpt-4o
+  adversarial: gpt-4o
+
+adversarial:
+  sample_fraction: 0.2
+  confidence_threshold: 2
+
+patterns:
+  - E/N
+  - N/E
+  - E/M
+  - M/E
+  - N/M
+  - M/N
+  - none
+  - mixed
+  - not_codable
+
+confounds:
+  - role_obligation
+  - strategic_influence
+  - identity_protection
+  - material_incentive
+  - status_competition
+  - retrospective_rationalization
+  - none_clear
+
+evidence_tiers:
+  - 1  # expressed preference
+  - 2  # selective dissatisfaction
+  - 3  # behavioral persistence
+  - 4  # costly rejection
+  - 5  # repeated dissociation
+
+inclusion_hard_requirements:
+  - named_agent
+  - normative_conflict
+  - resolution_event
+  - post_resolution_material
+  - primary_url
+  - verbatim_excerpt
+
+candidate_fields:
+  - episode_id
+  - corpus
+  - title
+  - agent
+  - agent_role
+  - resolution_event
+  - resolution_date
+  - primary_url
+  - secondary_url
+  - excerpt_pre
+  - excerpt_post
+  - stakes
+  - notes
+
+coded_fields:
+  - M_active
+  - M_sat
+  - E_active
+  - E_sat
+  - N_active
+  - N_sat
+  - pattern
+  - evidence_tier
+  - confounds
+  - confidence
+  - coding_rationale
+  - adversarial_verdict
